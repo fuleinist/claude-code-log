@@ -391,11 +391,12 @@
   
   /* Fork point element — standalone structural element after a fork message */
   .fork-point {
-      margin: 8px 0 4px 0;
+      margin: 8px 0 2em 0;
       padding: 8px 14px;
       font-size: 0.85em;
       color: var(--text-muted, #6c757d);
       border-left: 3px solid #adb5bd;
+      border-radius: 8px;
   }
   
   .fork-point-header {
@@ -2842,12 +2843,16 @@
       border: none;
       border-left: 3px solid #adb5bd;
       padding: 8px 14px;
-      margin: 4px 0 8px 0;
+      margin: 2em 0 1em 0;
   }
   
   .branch-header .header {
       font-size: 1em;
       margin-bottom: 0;
+  }
+  
+  .branch-header .fold-bar-section.folded {
+      border-bottom-color: #adb5bd;
   }
   
   .session-subtitle {
@@ -3429,11 +3434,12 @@
   
   /* Fork point element — standalone structural element after a fork message */
   .fork-point {
-      margin: 8px 0 4px 0;
+      margin: 8px 0 2em 0;
       padding: 8px 14px;
       font-size: 0.85em;
       color: var(--text-muted, #6c757d);
       border-left: 3px solid #adb5bd;
+      border-radius: 8px;
   }
   
   .fork-point-header {
@@ -7989,12 +7995,16 @@
       border: none;
       border-left: 3px solid #adb5bd;
       padding: 8px 14px;
-      margin: 4px 0 8px 0;
+      margin: 2em 0 1em 0;
   }
   
   .branch-header .header {
       font-size: 1em;
       margin-bottom: 0;
+  }
+  
+  .branch-header .fold-bar-section.folded {
+      border-bottom-color: #adb5bd;
   }
   
   .session-subtitle {
@@ -8576,11 +8586,12 @@
   
   /* Fork point element — standalone structural element after a fork message */
   .fork-point {
-      margin: 8px 0 4px 0;
+      margin: 8px 0 2em 0;
       padding: 8px 14px;
       font-size: 0.85em;
       color: var(--text-muted, #6c757d);
       border-left: 3px solid #adb5bd;
+      border-radius: 8px;
   }
   
   .fork-point-header {
@@ -13235,12 +13246,16 @@
       border: none;
       border-left: 3px solid #adb5bd;
       padding: 8px 14px;
-      margin: 4px 0 8px 0;
+      margin: 2em 0 1em 0;
   }
   
   .branch-header .header {
       font-size: 1em;
       margin-bottom: 0;
+  }
+  
+  .branch-header .fold-bar-section.folded {
+      border-bottom-color: #adb5bd;
   }
   
   .session-subtitle {
@@ -13822,11 +13837,12 @@
   
   /* Fork point element — standalone structural element after a fork message */
   .fork-point {
-      margin: 8px 0 4px 0;
+      margin: 8px 0 2em 0;
       padding: 8px 14px;
       font-size: 0.85em;
       color: var(--text-muted, #6c757d);
       border-left: 3px solid #adb5bd;
+      border-radius: 8px;
   }
   
   .fork-point-header {
@@ -18538,12 +18554,16 @@
       border: none;
       border-left: 3px solid #adb5bd;
       padding: 8px 14px;
-      margin: 4px 0 8px 0;
+      margin: 2em 0 1em 0;
   }
   
   .branch-header .header {
       font-size: 1em;
       margin-bottom: 0;
+  }
+  
+  .branch-header .fold-bar-section.folded {
+      border-bottom-color: #adb5bd;
   }
   
   .session-subtitle {
@@ -19125,11 +19145,12 @@
   
   /* Fork point element — standalone structural element after a fork message */
   .fork-point {
-      margin: 8px 0 4px 0;
+      margin: 8px 0 2em 0;
       padding: 8px 14px;
       font-size: 0.85em;
       color: var(--text-muted, #6c757d);
       border-left: 3px solid #adb5bd;
+      border-radius: 8px;
   }
   
   .fork-point-header {
